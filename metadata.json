@@ -1,0 +1,6 @@
+{
+  "name": "SPCA TechQuiz",
+  "description": "SPCA TechQuiz: Retro arcade-styled technical quiz arena with participant terminals and operator mission control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
